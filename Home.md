@@ -14,6 +14,39 @@ The application is hosted in a free tier account on AWS. If the links are broken
 
 **Back-end documentation**
 
+# Tech stack
+- Project management: GitLab issues and boards.
+- Project development:
+	- IDEs: Visual Studio Code, IntelliJ IDEA, MySQL Workbench, Selenium IDE.
+	- Versioning control: Git and GitLab.
+	- Front-end: Vite + React.
+	- Back End: Spring Boot, Lombok, OpenApi 3, JWT, Security, SMTP Gmail.
+	- Database: MySQL.
+	- Cloud achitecture: VPC, S3, RDS, Docker, CI/CD Gitlab.
+	- Testing: 
+		- Backend: Junit5 y Mockito; 
+		- Frontend : React testing library y Jest; API Testing:Postman y Swagger.
+	
+# Working methodology
+At the beginning of the project, we analyzed the requirements, visualized tasks, and identified the comfort areas where each member could develop. We got organized according to recognized strong points where we maximized team productivity.
+
+In the areas where more than one team member was involved, feature progress, challenges, and next steps were discussed in a daily meeting. We agreed to communicate when a branch was modified and pushed to the repository.
+
+In the first sprint, there was no problem with the proposed tasks. As the project progressed, intervention and collaboration of the team in different areas throughout the project became necessary.
+
+At the end of the second sprint, we identified the necessity to schedule team meetings three times a week to evaluate the overall situation of the project.
+At the end of each sprint, a meeting was held to review how the team developed, what we should start doing, what we should stop doing, and what actions to take so the teamwork could come to fruition.
+
+The workflow used in GitLab to carry out the project in an organized way is shown in the following diagram, where the backEnd and frontEnd branches have independent pipelines for the integration and continuous deployment of the applications.
+
+>Al comienzo del proyecto, analizamos los requerimientos, visualizamos tareas e identificamos las áreas de confort en que cada miembro podría desenvolverse. Nos organizamos de acuerdo a las fortalezas encontradas en donde maximizábamos la productividad del equipo.
+En las áreas donde había mas de una persona involucrada, se hizo una reunión diaria en donde se hablaba los avances, retos y pasos a seguir. Se llegó al acuerdo de comunicar siempre que se modificara una “branch” y se hiciera “push” al repositorio.
+En el primer sprint no hubo problemas con el desarrollo de las actividades propuestas. Conforme el proyecto avanzó se hizo necesaria la intervención y colaboración del equipo en distintas áreas a lo largo del proyecto.
+Al finalizar el segundo sprint se vio la necesidad de organizar reuniones tres veces por semana donde se reunía todo el equipo para evaluar la situación general del proyecto.
+Al finalizar cada sprint, se realizaba una reunión para revisar como se desenvolvió el equipo, que deberíamos empezar a hacer, que deberíamos dejar de hacer y que acciones a tomar para que el trabajo en equipo llegara a buen término.
+El flujo de trabajo utilizado en GitLab para llevar el proyecto de manera organizada se muestra en el siguiente diagrama, donde las ramas backEnd y frontEnd cuentan con pipelines independientes para la integración y deploy continuo de las aplicaciones.
+
+![BranchFlow](src/BranchFlow.png)
 
 ## Team
 This section will describe the roles performed by every team member and shows their contributions to this project.
@@ -120,27 +153,6 @@ Performed design and implementation of back-end and database. Contributed to bac
 | Database | <span>:large_blue_circle: :large_blue_circle: :large_blue_circle:</span> |
 	
 </div>
-	
-# Working methodology
-At the beginning of the project, we analyzed the requirements, visualized tasks, and identified the comfort areas where each member could develop. We got organized according to recognized strong points where we maximized team productivity.
-
-In the areas where more than one team member was involved, feature progress, challenges, and next steps were discussed in a daily meeting. We agreed to communicate when a branch was modified and pushed to the repository.
-
-In the first sprint, there was no problem with the proposed tasks. As the project progressed, intervention and collaboration of the team in different areas throughout the project became necessary.
-
-At the end of the second sprint, we identified the necessity to schedule team meetings three times a week to evaluate the overall situation of the project.
-At the end of each sprint, a meeting was held to review how the team developed, what we should start doing, what we should stop doing, and what actions to take so the teamwork could come to fruition.
-
-The workflow used in GitLab to carry out the project in an organized way is shown in the following diagram, where the backEnd and frontEnd branches have independent pipelines for the integration and continuous deployment of the applications.
-
->Al comienzo del proyecto, analizamos los requerimientos, visualizamos tareas e identificamos las áreas de confort en que cada miembro podría desenvolverse. Nos organizamos de acuerdo a las fortalezas encontradas en donde maximizábamos la productividad del equipo.
-En las áreas donde había mas de una persona involucrada, se hizo una reunión diaria en donde se hablaba los avances, retos y pasos a seguir. Se llegó al acuerdo de comunicar siempre que se modificara una “branch” y se hiciera “push” al repositorio.
-En el primer sprint no hubo problemas con el desarrollo de las actividades propuestas. Conforme el proyecto avanzó se hizo necesaria la intervención y colaboración del equipo en distintas áreas a lo largo del proyecto.
-Al finalizar el segundo sprint se vio la necesidad de organizar reuniones tres veces por semana donde se reunía todo el equipo para evaluar la situación general del proyecto.
-Al finalizar cada sprint, se realizaba una reunión para revisar como se desenvolvió el equipo, que deberíamos empezar a hacer, que deberíamos dejar de hacer y que acciones a tomar para que el trabajo en equipo llegara a buen término.
-El flujo de trabajo utilizado en GitLab para llevar el proyecto de manera organizada se muestra en el siguiente diagrama, donde las ramas backEnd y frontEnd cuentan con pipelines independientes para la integración y deploy continuo de las aplicaciones.
-
-![BranchFlow](src/BranchFlow.png)
 
 # Project logbook
 1. First Sprint: This sprint demonstrated the skills of all team members and helped build confidence in each member's capabilities. Where the team works in an organized and collaborative way using daily meetings as a working method. We can summarize this as a successful sprint where a good work environment was generated.
@@ -158,19 +170,6 @@ One of the team's strengths is the ability to organize quickly and the readiness
 ## Team improvement opportunities
 There was a communication problem during the end of the second and third sprints where the work environment was tense and stressful, and frustration hit the team. Thankfully we could overcome this problem and kept working towards resolving the issues generated by this misunderstanding.
 >Hubo un problema de comunicación al final del segundo y tercer sprint donde el ambiente de trabajo fue tenso y estresante, en este momento la frustración golpeó el equipo. Afortunadamente pudimos sobrepasar este problema y continuamos trabajando en resolver los problemas generados por este mal entendido.
-
-# Tech stack
-- Project management: GitLab issues and boards.
-- Project development:
-	- IDEs: Visual Studio Code, IntelliJ IDEA, MySQL Workbench, Selenium IDE.
-	- Versioning control: Git and GitLab.
-	- Front-end: Vite + React.
-	- Back End: Spring Boot, Lombok, OpenApi 3, JWT, Security, SMTP Gmail.
-	- Database: MySQL.
-	- Cloud achitecture: VPC, S3, RDS, Docker, CI/CD Gitlab.
-	- Testing: 
-		- Backend: Junit5 y Mockito; 
-		- Frontend : React testing library y Jest; API Testing:Postman y Swagger.
 
 # Testing final report
 Click on the image to see the report.
