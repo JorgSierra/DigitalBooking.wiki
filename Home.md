@@ -6,14 +6,6 @@ This **web application** offers an online reservation service for hotels, apartm
 
 >Este proyecto consistió en aplicar todas las herramientas aprendidas a lo largo del curso Certified Tech Developer (CTD) de Digital House. Para las etapas de desarrollo de este proyecto, fue utilizado Scrum como marco de trabajo y eje central guiando el proceso, donde todos los miembros del equipo contribuyeron con sus habilidades más fuertes en las áreas donde fueron necesitadas. Esta **aplicación web** ofrece un servicio de reservas online para hoteles, apartamentos, hostels y B&B. Atreves de este canal, conectamos a huéspedes con anfitriones habilitando los huéspedes a reservar en cualquiera de los servicios mencionados, desde y hacia cualquier lugar alrededor del mundo a la distancia de un clic.
 
-## Try the app
-The application is hosted in a free tier account on AWS. If the links are broken please let us know by reporting an issue.
->La aplicación esta hosteada en una cuenta gratuita de AWS. Si los links estan rotos por favor dejanos saber reportando un issue.
-
-**Front-end app**
-
-**Back-end documentation**
-
 # Tech stack
 - Project management: GitLab issues and boards.
 - Project development:
@@ -22,10 +14,10 @@ The application is hosted in a free tier account on AWS. If the links are broken
 	- Front-end: Vite + React.
 	- Back End: Spring Boot, Lombok, OpenApi 3, JWT, Security, SMTP Gmail.
 	- Database: MySQL.
-	- Cloud achitecture: VPC, S3, RDS, Docker, CI/CD Gitlab.
+	- Cloud architecture: VPC, S3, RDS, Docker, CI/CD Gitlab.
 	- Testing: 
 		- Backend: Junit5 y Mockito; 
-		- Frontend : React testing library y Jest; API Testing:Postman y Swagger.
+		- Frontend: React testing library y Jest; API Testing: Postman y Swagger.
 
 # Testing final report
 Click on the image to see the report.
@@ -85,7 +77,7 @@ This section will describe the roles performed by every team member and shows th
 
 **Rodrigo Calvo**
 
-Performed design and implementation of AWS network settings. Contributed to database creation and management, and implementation of GitLab CI/CD.
+Performed design and implementation of AWS network settings. Contributed to database creation, management, and GitLab CI/CD implementation.
 >Realizó diseño e implementación de redes en AWS. Contribuyó en la creación y administración de la base de datos e implementando GitLab CI/CD.
 
 <div align="center">
@@ -102,7 +94,7 @@ Performed design and implementation of AWS network settings. Contributed to data
 
 **Gaston Innamorato**
 
-Performed design and implementation of React front-end. Contributed to creation of back-end features.
+Performed design and implementation of React front-end. Contributed to the creation of back-end features.
 >Realizó diseño e implementación de front-end desarrollado en React. Contribuyó en la creación de funciones del back-end.
 
 <div align="center">
@@ -186,7 +178,7 @@ Performed design and implementation of back-end and database. Contributed to bac
 </div>
 
 # Project logbook
-1. First Sprint: This sprint demonstrated the skills of all team members and helped build confidence in each member's capabilities. Where the team works in an organized and collaborative way using daily meetings as a working method. We can summarize this as a successful sprint where a good work environment was generated.
+1. First Sprint: This sprint demonstrated the skills of all team members and helped build confidence in each member's capabilities. Where the team works in an organized and collaborative way using daily meetings as a working method, we can summarize this as a successful sprint where a good work environment was generated.
 	> Este sprint demostró las habilidades de todos los integrantes del equipo y ayudó a generar confianza en las capacidades de cada miembro. Donde el equipo trabajo de manera organizada y colaborativa utilizando reuniones diarias como método de trabajo. Podemos resumir esté como un sprint exitoso donde se llego a generar un buen clima de trabajo.
 2. Second Sprint: In the sprint retrospective, teamwork and communication were highlighted by all team members. The work methodology was similar to the first sprint. The entire team noted exceptional commitment to delivering an excellent final product. Communication was weaker compared to the first sprint leading to a loss of the general picture of the project and some unfinished tasks.
 	> En la ceremonia retrospectiva, el trabajo en equipo y la comunicación fueron resaltados por todos los miembros del equipo. La metodología de trabajo en este sprint fue similar a la utilizada en el primer sprint. Todo el equipo notó compromiso excepcional a entregar un excelente producto final. La comunicación en este sprint fue más débil que la presentada en el primer sprint llevado a una perdida de la vista general del proyecto y algunas tareas sin terminar.
