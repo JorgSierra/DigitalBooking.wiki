@@ -1,4 +1,4 @@
-# <img src="src/logoDb.png"  width="65" height="50"> DigitalBooking
+# <img src="https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/logoDb.png"  width="65" height="50"> DigitalBooking
 
 This project consisted of applying all the tools learned through the Digital House's course: Certified Tech Developer (CTD). For the development stages of this project, the Scrum framework was the backbone guiding the process, where every team member contributed with their strong skills in the areas needed.
 
@@ -46,7 +46,7 @@ Al finalizar el segundo sprint se vio la necesidad de organizar reuniones tres v
 Al finalizar cada sprint, se realizaba una reunión para revisar como se desenvolvió el equipo, que deberíamos empezar a hacer, que deberíamos dejar de hacer y que acciones a tomar para que el trabajo en equipo llegara a buen término.
 El flujo de trabajo utilizado en GitLab para llevar el proyecto de manera organizada se muestra en el siguiente diagrama, donde las ramas backEnd y frontEnd cuentan con pipelines independientes para la integración y deploy continuo de las aplicaciones.
 
-![BranchFlow](src/BranchFlow.png)
+![BranchFlow](https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/BranchFlow.png)
 
 ## Team
 This section will describe the roles performed by every team member and shows their contributions to this project.
@@ -177,20 +177,20 @@ Click on the image to see the report.
 
 <div align="center">	
 
-[<img src="src/TestingReportCover.png">](src/InformeTesting.pdf)
+[<img src="https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/TestingReportCover.png">](https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/InformeTesting.pdf)
 	
 </div>
 
 **Report links**
 > **Links del informe**
-- [Testing DB Sprint 1](src/DBTSprint1.xlsx)
-- [POSTMAN COLLECTION](src/db.postman_test_run.json)
+- [Testing DB Sprint 1](https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/DBTSprint1.xlsx)
+- [POSTMAN COLLECTION](https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/db.postman_test_run.json)
 
 # Cloud architecture
 
 <div align="center">	
 
-<img src="src/CloudAchitectureDiag.png">
+<img src="https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/CloudAchitectureDiag.png">
 	
 </div>
 
@@ -198,6 +198,6 @@ Click on the image to see the report.
 
 <div align="center">	
 
-<img src="src/DB_DER.png">
+<img src="https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/DB_DER.png">
 	
 </div>
