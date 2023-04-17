@@ -75,8 +75,8 @@ El flujo de trabajo utilizado en GitLab para llevar el proyecto de manera organi
 
 Pipelines used during project development
 
-[Fron-end pipeline]https://github.com/JorgSierra/DigitalBooking/tree/frontEnd
-[Back-end pipeline]https://github.com/JorgSierra/DigitalBooking/tree/backEnd
+[Fron-end pipeline](https://github.com/JorgSierra/DigitalBooking/tree/frontEnd)
+[Back-end pipeline](https://github.com/JorgSierra/DigitalBooking/tree/backEnd)
 
 ## Team
 This section will describe the roles performed by every team member and shows their contributions to this project.
