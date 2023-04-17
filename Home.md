@@ -71,6 +71,13 @@ El flujo de trabajo utilizado en GitLab para llevar el proyecto de manera organi
 
 ![BranchFlow](https://github.com/JorgSierra/DigitalBooking/blob/b21791907d00586d65085946aef8260db7c00b51/src/BranchFlow.png)
 
+**GitLab pipelines**
+
+Pipelines used during project development
+
+[Fron-end pipeline]https://github.com/JorgSierra/DigitalBooking/tree/frontEnd
+[Back-end pipeline]https://github.com/JorgSierra/DigitalBooking/tree/backEnd
+
 ## Team
 This section will describe the roles performed by every team member and shows their contributions to this project.
 >Esta sección describirá los roles desempeñados por cada miembro del equipo y se mostrará sus contribuciones aplicadas en este proyecto.
