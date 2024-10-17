@@ -51,16 +51,15 @@ Click on the image to see the report.
 </div>
 	
 # Working methodology
-At the beginning of the project, we analyzed the requirements, visualized tasks, and identified the comfort areas where each member could develop. We got organized according to recognized strong points where we maximized team productivity.
+At the start of the project, we thoroughly analyzed the requirements, visualized tasks, and identified the comfort areas where each team member could shine. By organizing ourselves around our recognized strengths, we maximized team productivity.
 
-In the areas where more than one team member was involved, feature progress, challenges, and next steps were discussed in a daily meeting. We agreed to communicate when a branch was modified and pushed to the repository.
+In areas where multiple team members collaborated, we held daily meetings to discuss feature progress, challenges, and next steps. We also established a protocol for communicating any modifications made to branches pushed to the repository.
 
-In the first sprint, there was no problem with the proposed tasks. As the project progressed, intervention and collaboration of the team in different areas throughout the project became necessary.
+During the first sprint, we successfully completed the proposed tasks without any issues. However, as the project advanced, it became clear that increased intervention and collaboration across different areas were necessary.
 
-At the end of the second sprint, we identified the necessity to schedule team meetings three times a week to evaluate the overall situation of the project.
-At the end of each sprint, a meeting was held to review how the team developed, what we should start doing, what we should stop doing, and what actions to take so the teamwork could come to fruition.
+By the end of the second sprint, we recognized the need to schedule team meetings three times a week to assess the overall project status. After each sprint, we held a retrospective meeting to evaluate our development, identify what we should start and stop doing, and determine the actions needed to ensure our teamwork thrived.
 
-The workflow used in GitLab to carry out the project in an organized way is shown in the following diagram, where the backEnd and frontEnd branches have independent pipelines for the integration and continuous deployment of the applications.
+The workflow we utilized in GitLab to keep the project organized is illustrated in the following diagram, showcasing independent pipelines for integration and continuous deployment in both the backEnd and frontEnd branches.
 
 >Al comienzo del proyecto, analizamos los requerimientos, visualizamos tareas e identificamos las áreas de confort en que cada miembro podría desenvolverse. Nos organizamos de acuerdo a las fortalezas encontradas en donde maximizábamos la productividad del equipo.
 En las áreas donde había mas de una persona involucrada, se hizo una reunión diaria en donde se hablaba los avances, retos y pasos a seguir. Se llegó al acuerdo de comunicar siempre que se modificara una “branch” y se hiciera “push” al repositorio.
